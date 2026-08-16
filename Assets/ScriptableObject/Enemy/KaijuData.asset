@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9877f8ab32f5e7048b47e91130e7773e, type: 3}
+  m_Name: KaijuData
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  lives: 4
+  speed: 1
+  damage: 1
+  pointReward: 4
